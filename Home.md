@@ -1,0 +1,5 @@
+Merhabalar,
+İstanbul da web tasarım, seo ve sunucu hizmetleri sunan firmamız, kurumsal firmalara, kobilere, eğitim kurumlarına ve derneklere [web tasarımı](http://aceksemedia.com/) ve seo alanında yenilikçi alt yapısı ve tecrübeli ekibi ile profesyonel çalışmalar üretmektedir.
+Günümüz Teknolojisi ile birlikte gelişerek büyüyen, Büyük bir pazar haline gelen web ortamı, teknolojinin getirdiği yenilikler sayesinde hemem hemen tüm mobil ve sabit smart teknoloji ürünleri olarak ta adlandırılan bilgisayarlar ile  internet ve intranet ağlarına erişimini sağlamak oldukça basite indirgenmiştir. Günümüzde her yerden internet ve intranet ağına erişim sağlayabiliyoruz.
+Yapılan [web tasarım](http://aceksemedia.com/) (web design) çalışmalarımız tamamen mobile uyumlu halde tasarlanıp müşterilerimize uygun biçimde hazırlanmaktadır. Teknolojide sınıf ayrımı yapmaksızın her yerden internet sitenize ulaşabilir. Yönetim paneli ile değişiklikler yapabilir, ziyaretçilerinizin daha kolay dolaşımını sağlayabilirsiniz.
+Dilerseniz mevcut olan internet sitemizden bizlere ulaşabilir. bizlerden daha detaylı bilgi edinebilirsiniz. Bu Makaleyi okuduğunuz için sizlere teşekkür ederiz.
